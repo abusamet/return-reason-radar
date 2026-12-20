@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "return-reason-radar"
+version = "0.1.0"
+description = "Root-cause analysis for Bangladesh COD return reasons in Bangla, Banglish and English"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["cod", "returns", "bangladesh", "f-commerce", "root-cause"]
+
+[project.scripts]
+return-reason-radar = "return_reason_radar.cli:main"
+
+[tool.setuptools]
+packages = ["return_reason_radar"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
