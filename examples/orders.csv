@@ -1,0 +1,21 @@
+order_id,date,status,reason,product,courier,district,delivery_charge,return_charge,packaging_cost,ad_cost
+F-001,2026-12-01,delivered,,Ladies three-piece,Pathao,Dhaka,70,0,25,120
+F-002,2026-12-01,delivered,,Ladies three-piece,Pathao,Dhaka,70,0,25,120
+F-003,2026-12-01,returned,phone dhore nai,Ladies three-piece,Pathao,Dhaka,70,35,25,120
+F-004,2026-12-02,delivered,,Wireless earbuds,Steadfast,Chattogram,135,0,20,90
+F-005,2026-12-02,returned,chobir moto na rong alada,Ladies three-piece,Pathao,Khulna,130,65,25,120
+F-006,2026-12-03,delivered,,Wireless earbuds,Steadfast,Dhaka,75,0,20,90
+F-007,2026-12-03,returned,delivery charge beshi,Ladies three-piece,RedX,Sylhet,120,60,25,120
+F-008,2026-12-04,delivered,,Ladies three-piece,Pathao,Dhaka,70,0,25,120
+F-009,2026-12-04,returned,ami order kori nai,Wireless earbuds,Steadfast,Rajshahi,135,0,20,90
+F-010,2026-12-05,delivered,,Wireless earbuds,Steadfast,Dhaka,75,0,20,90
+F-011,2026-12-05,returned,size mile nai,Ladies three-piece,Pathao,Dhaka,70,35,25,120
+F-012,2026-12-06,delivered,,Ladies three-piece,RedX,Dhaka,65,0,25,120
+F-013,2026-12-08,returned,phone bondho,Wireless earbuds,Steadfast,Barishal,135,0,20,90
+F-014,2026-12-08,delivered,,Ladies three-piece,Pathao,Chattogram,130,0,25,120
+F-015,2026-12-09,returned,ভুল ঠিকানা,Ladies three-piece,Pathao,Rangpur,130,65,25,120
+F-016,2026-12-09,delivered,,Wireless earbuds,RedX,Dhaka,65,0,20,90
+F-017,2026-12-10,returned,damaged product vanga,Wireless earbuds,Steadfast,Dhaka,75,0,20,90
+F-018,2026-12-10,delivered,,Ladies three-piece,Pathao,Dhaka,70,0,25,120
+F-019,2026-12-11,returned,,Ladies three-piece,Pathao,Dhaka,70,35,25,120
+F-020,2026-12-11,delivered,,Wireless earbuds,Steadfast,Khulna,135,0,20,90
