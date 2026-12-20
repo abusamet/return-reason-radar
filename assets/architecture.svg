@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+  <rect width="1280" height="300" fill="#0a1628"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#ffffff" text-anchor="middle">
+    <rect x="30" y="105" width="210" height="90" rx="14" fill="#12294d" stroke="#d4af37"/>
+    <text x="135" y="145">Orders CSV</text><text x="135" y="172" font-size="15" fill="#b8c6dd">status · remark · costs</text>
+    <rect x="300" y="105" width="230" height="90" rx="14" fill="#12294d" stroke="#d4af37"/>
+    <text x="415" y="145">Classifier</text><text x="415" y="172" font-size="15" fill="#b8c6dd">14 reasons · BN/Banglish/EN</text>
+    <rect x="590" y="105" width="230" height="90" rx="14" fill="#12294d" stroke="#d4af37"/>
+    <text x="705" y="145">Root-cause engine</text><text x="705" y="172" font-size="15" fill="#b8c6dd">Pareto · loss · slices</text>
+    <rect x="880" y="105" width="170" height="90" rx="14" fill="#12294d" stroke="#d4af37"/>
+    <text x="965" y="145">Reports</text><text x="965" y="172" font-size="15" fill="#b8c6dd">EN/BN · JSON · MD</text>
+    <rect x="1100" y="105" width="150" height="90" rx="14" fill="#12294d" stroke="#d4af37"/>
+    <text x="1175" y="145">Fix first</text><text x="1175" y="172" font-size="15" fill="#b8c6dd">owner + action</text>
+  </g>
+  <g stroke="#d4af37" stroke-width="3">
+    <line x1="240" y1="150" x2="295" y2="150"/><line x1="530" y1="150" x2="585" y2="150"/>
+    <line x1="820" y1="150" x2="875" y2="150"/><line x1="1050" y1="150" x2="1095" y2="150"/>
+  </g>
+  <text x="640" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">Return Reason Radar — architecture</text>
+</svg>
